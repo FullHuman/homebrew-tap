@@ -8,15 +8,15 @@ class Orphos < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/FullHuman/orphos/releases/download/v0.5.0/orphos-cli-aarch64-darwin.tar.gz"
-      sha256 "e38d1384549f91ddaa4006f3e372f28d31bd4f3d227a486b80c00745632299db"
+      url "https://github.com/FullHuman/orphos/releases/download/v0.6.0/orphos-cli-aarch64-darwin.tar.gz"
+      sha256 "7238097012e68589039d89f10f1d46ffe17b1c6e021c5a6f27c010308cb9625b"
     end
 
     # The releases have no binary for Intel Macs, so Orphos is built from
     # the sources of the release there.
     on_intel do
-      url "https://github.com/FullHuman/orphos/archive/refs/tags/v0.5.0.tar.gz"
-      sha256 "04c89148446a3ea174b7538210b23d62ecc617a4d26f0d320159627152a4ae50"
+      url "https://github.com/FullHuman/orphos/archive/refs/tags/v0.6.0.tar.gz"
+      sha256 "cc661f8c42dc8844b3f4ed49023e53324b7a4036c6968ee36f9cf037d8d9a21a"
 
       depends_on "rust" => :build
     end
@@ -24,13 +24,13 @@ class Orphos < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/FullHuman/orphos/releases/download/v0.5.0/orphos-cli-aarch64-linux.tar.gz"
-      sha256 "d2498111617c07bba1813b218a42143ee94f327358ecbfa48e003cdf0f899c23"
+      url "https://github.com/FullHuman/orphos/releases/download/v0.6.0/orphos-cli-aarch64-linux.tar.gz"
+      sha256 "5456fe6977b37973623aaad064260f78fb8dcd261c175f702da2d8d93f70094d"
     end
 
     on_intel do
-      url "https://github.com/FullHuman/orphos/releases/download/v0.5.0/orphos-cli-x86_64-linux.tar.gz"
-      sha256 "94683514c9dd328a4704673d2a0c3b99efd54863dcdb0f197a8289caf2b1c2e3"
+      url "https://github.com/FullHuman/orphos/releases/download/v0.6.0/orphos-cli-x86_64-linux.tar.gz"
+      sha256 "26e9195d3ce90cfb22ab4d605d1715b580d3e129ad55d34c46e19803e2b31ebc"
     end
   end
 
